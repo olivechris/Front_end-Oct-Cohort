@@ -1,0 +1,81 @@
+<!--forms 
+form tag <form>
+    action "#"
+    method "post"
+    for
+    fieldset--- to map the area 
+    legend
+    options
+    label
+    input
+        id ""
+        class= ""
+        submit 
+        placeholder ""
+        types "email" "password" "text"
+        
+</form>
+-->
+<div class="Authentication">
+    <form id="userReg"  action="#" method="post">
+        <label for="username">username:</label>
+        <input type="text" name="username" placeholder="Enter your username" required><br><br>
+        <label for="email">Email:</label>
+        <input type="email" name="user email" placeholder="Enter your email" required><br><br>
+        <label for="password">password:</label>
+        <input type="password" name="password" placeholder="enter your password" required><br><br>
+        <input type="submit" value="Register">
+    </form>
+</div>
+
+<fieldset>
+    <legend>Personal Info</legend>
+    <form action="#">
+        <label for="name">Full Name:</label>
+        <input type="text" name="Name" placeholder="Enter your full name">
+        <br> <br>
+        <label for="email">Email:</label>
+        <input type="email" name="email" placeholder="Enter your email">
+        <br> <br>
+        <label for="age">Age:</label>
+        <input type="number" name="age">
+    </form>
+</fieldset>
+<br>
+<br>
+<fieldset>
+<legend>Gender</legend>
+<label for="male">Male</label>
+<input type="radio" name="male" value="Male">
+<label for="Female">Female</label>
+<input type="radio" name="Female" value="Female">
+<label for="other">other</label>
+<input type="radio" name="other" value="other">
+</fieldset>
+<label for="Country">Country:</label>
+<select name="Country" id="Country">
+    <option value="">--Select Country</option>
+    <option value="Nigeria">Nigeria</option>
+    <option value="Japan">Japan</option>
+    <option value="Spain">Spain</option>
+    <option value="France">France</option>
+    <option value="German">German</option>
+    <option value="Us">US</option>
+</select>
+<br><br>
+<label for="city">City:</label>
+<input list="cities" name="city" placeholder="Type your city">
+<datalist>
+    <option value="Lagos">
+    <option value="Acra">
+    <option value="Enugu">
+    <option value="Abuja">
+    <option value=""></option>
+</datalist>
+<br><br>
+<label for="bio">Short Bio:</label>
+<textarea name="bio" id="bio" rows="4" cols="10" placeholder="Tell us about yourself"></textarea>
+<br><br>
+<label for="terms">
+    <input type="checkbox"> I accept the terms and conditions
+</label>
